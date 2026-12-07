@@ -1,0 +1,116 @@
+.doctor-profile-card {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 2.75rem;
+  align-items: center;
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  border: 1px solid var(--color-grey-border);
+  box-shadow: var(--shadow-md);
+}
+
+.doctor-profile__photo-wrap {
+  position: relative;
+}
+
+.doctor-profile__photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 470px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-md);
+  border: 3px solid var(--color-turquoise-soft);
+}
+
+.doctor-profile__placeholder-note {
+  margin-top: 0.65rem;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.doctor-profile__qual {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-teal);
+  margin-bottom: 0.85rem;
+}
+
+.doctor-profile__specs-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-block: 1.35rem 1.75rem;
+}
+
+.doctor-profile__spec-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-grey);
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-lime);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.doctor-profile__spec-pill svg {
+  color: var(--color-teal);
+  flex-shrink: 0;
+}
+
+.doctor-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.doctor-expertise-card {
+  padding: 1.75rem;
+  border-left: 5px solid var(--color-turquoise);
+}
+
+.doctor-consultation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.consultation-info-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+}
+
+.consultation-info-item__label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-lime);
+  margin-bottom: 0.35rem;
+}
+
+.consultation-info-item__value {
+  color: var(--color-white);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+@media (max-width: 960px) {
+  .doctor-profile-card,
+  .doctor-expertise-grid,
+  .doctor-consultation-grid,
+  .doctor-profile__specs-list {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-profile-card {
+    padding: 1.5rem;
+  }
+}

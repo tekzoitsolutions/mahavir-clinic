@@ -1,0 +1,219 @@
+.clinic-preview-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.clinic-preview-card__img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.clinic-preview-card__body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  flex: 1;
+}
+
+.clinic-preview-card__meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.clinic-preview-card__meta svg {
+  color: var(--color-turquoise);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* Full Clinics Page Sections */
+.clinics-notice {
+  background-color: var(--color-turquoise-soft);
+  border-left: 5px solid var(--color-teal);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.clinics-notice svg {
+  color: var(--color-teal);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.clinic-detail-section {
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-grey-border);
+}
+
+.clinic-detail-section--white {
+  background-color: var(--color-white);
+}
+
+.clinic-detail-section--grey {
+  background-color: var(--color-grey);
+}
+
+.clinic-detail-section--teal {
+  background-color: var(--color-teal);
+  color: var(--color-white);
+  border-color: var(--color-teal-deep);
+}
+
+.clinic-detail-section--teal h2,
+.clinic-detail-section--teal h3 {
+  color: var(--color-white);
+}
+
+.clinic-detail-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.clinic-detail-grid--reverse .clinic-detail-media {
+  order: 2;
+}
+
+.clinic-detail-media {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.clinic-detail-photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.clinic-map-placeholder {
+  background-color: var(--color-white);
+  border: 2px dashed var(--color-turquoise);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  text-align: center;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.clinic-detail-section--teal .clinic-map-placeholder {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-lime);
+  color: var(--color-white);
+}
+
+.clinic-map-placeholder svg {
+  color: var(--color-turquoise);
+}
+
+.clinic-detail-section--teal .clinic-map-placeholder svg {
+  color: var(--color-lime);
+}
+
+.clinic-detail-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.clinic-info-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.clinic-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-grey);
+}
+
+.clinic-detail-section--grey .clinic-info-row {
+  background-color: var(--color-white);
+}
+
+.clinic-detail-section--teal .clinic-info-row {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.clinic-info-row svg {
+  color: var(--color-teal);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.clinic-detail-section--teal .clinic-info-row svg {
+  color: var(--color-lime);
+}
+
+.clinic-info-row__label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.clinic-detail-section--teal .clinic-info-row__label {
+  color: var(--color-lime);
+}
+
+.clinic-info-row__val {
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.clinic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.clinic-phone-pending {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.clinic-detail-section--teal .clinic-phone-pending {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 960px) {
+  .clinic-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clinic-detail-grid--reverse .clinic-detail-media {
+    order: 0;
+  }
+
+  .clinic-detail-section {
+    padding: 1.35rem;
+  }
+}
